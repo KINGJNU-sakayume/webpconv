@@ -6,7 +6,16 @@ WebP 파일을 iOS 사진앱에서 재생 가능한 형식(MP4 · JPEG)으로 �
 - **정지 WebP → JPEG** (품질 0.92)
 - 드래그 앤 드롭 · 다중 파일 일괄 처리 · ZIP 일괄 다운로드
 - iOS Safari 우선 모바일 친화 UI
-- **Service Worker로 영구 캐싱** — 첫 방문 이후 오프라인에서도 동작
+- **Service Worker로 오프라인 캐싱** — 첫 방문 이후 오프라인에서도 동작
+
+## 시작 안내 · Quick start
+
+온라인에서 처음 연 뒤 오프라인 사용 전 페이지를 다시 열어 보세요. 사이트 데이터를 삭제하면 변환기에 필요한 캐시도 지워질 수 있습니다.
+
+Open the converter online first and check that it reopens offline. Clearing site data can remove the cached tools used to turn WebP into JPEG or MP4.
+
+- 관련 파일 · Explore — [`sw.js`](sw.js)
+- 로컬 실행 · Run locally — `python3 -m http.server 8000 --bind 127.0.0.1`
 
 ## 사용법
 
